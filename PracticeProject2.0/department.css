@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0px;
+  z-index: 99;
+}
+
+.logo img {
+  width: 240px;
+  height: 30px;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  border-bottom: 2px solid transparent; /* Creates a transparent underline */
+  padding-bottom: 10px;
+}
+
+nav ul li a:hover {
+  color: #007BFF;
+  border-bottom: 2px solid black;
+}
+
+.logout button {
+  background-color: #444;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.logout button:hover {
+  background-color: #333;
+}
+
+/* main {
+  padding: 50px;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.department-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.department-card {
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.department-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.department-card h2 {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: normal;
+} */
+main {
+  padding: 50px;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+/* Department container with grid layout */
+.department-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal-width columns */
+  gap: 20px;
+}
+
+/* Department card styling */
+.department-card {
+  position: relative;
+  width: 80%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Adding the blur effect to the image */
+.department-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: inherit; /* Inherits the background image */
+  filter: blur(4px); /* Blurs the background image */
+  z-index: 1;
+}
+
+/* Text content over the image */
+.department-card .content {
+  position: relative;
+  z-index: 2; /* Ensure the text is above the blur */
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background for better readability */
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.department-card h2 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.department-card a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Responsive behavior for 2 rows */
+.department-container > .department-card:nth-child(4),
+.department-container > .department-card:nth-child(5) {
+  grid-column: span 1; /* These two cards stay in their own columns */
+}
+
+/* Ensure proper layout on smaller screens */
+@media (max-width: 768px) {
+  .department-container {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .department-container {
+    grid-template-columns: 1fr; /* Stack the cards in one column on very small screens */
+  }
+}
+
+footer h3 {
+  font-size: 18px;
+  color: #fff;
+}
+
+footer p, footer ul li a {
+  font-size: 14px;
+  color: #f0f0f0;
+}
+
+footer ul {
+  padding: 0;
+  margin: 0;
+}
+
+footer ul li {
+  margin-bottom: 10px;
+}
+
+footer ul li a:hover {
+  color: #FFD700;
+}
+a{
+  text-decoration: none;
+}

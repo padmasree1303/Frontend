@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.eventheading{
+  /* height: 40px;
+  width:  40px; */
+  text-align: center;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0px;
+  z-index: 99;
+}
+nav ul li a:hover {
+  color: #007BFF;
+  border-bottom: 2px solid black; 
+}
+.logo img {
+  width: 240px;
+  height: 30px;
+}
+/* .logo {
+  font-size: 24px;
+  font-weight: bold;
+} */
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  border-bottom: 2px solid transparent; /* Creates a transparent underline */
+  padding-bottom: 10px;
+}
+
+.logout button {
+  background-color: #444;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.logout button:hover {
+  background-color: #333;
+}
+.events-section {
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.event-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.event-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.event-content {
+  flex: 1;
+  padding-right: 20px;
+  text-align: left; /* Ensures the text aligns properly */
+}
+
+.event-image {
+  flex-shrink: 0;
+}
+
+.event-image img {
+  width: 300px;
+  height: 200px; /* Ensures uniform height for all images */
+  border-radius: 8px;
+  object-fit: cover; /* Ensures the image fits the box without distortion */
+}
+
+.event-item:nth-child(odd) {
+  flex-direction: row-reverse; /* Reverse the order of image and content for odd items */
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  .event-item {
+      flex-direction: column; /* For smaller screens, stack content vertically */
+  }
+
+  .event-item:nth-child(odd) {
+      flex-direction: column; /* Ensure even odd elements follow the same stack */
+  }
+
+  .event-image img {
+      width: 100%;
+      height: auto; /* Image will adjust height automatically on small screens */
+  }
+
+  .event-content {
+      padding-right: 0;
+      margin-bottom: 10px;
+  }
+}
+
+footer h3 {
+  font-size: 18px;
+  color: #fff;
+}
+
+footer p, footer ul li a {
+  font-size: 14px;
+  color: #f0f0f0;
+}
+
+footer ul {
+  padding: 0;
+  margin: 0;
+}
+
+footer ul li {
+  margin-bottom: 10px;
+}
+
+footer ul li a:hover {
+  color: #FFD700;
+}
+a{
+  text-decoration: none;
+}

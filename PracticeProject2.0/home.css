@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0px;
+  z-index: 99;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.transparent {
+  background-color: rgba(240, 240, 240, 0.5); /* You can adjust the transparency */
+  box-shadow: none; /* Optionally remove the shadow when transparent */
+}
+.logo img {
+  width: 240px;
+  height: 30px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  border-bottom: 2px solid transparent; /* Creates a transparent underline */
+  padding-bottom: 10px;
+}
+
+nav ul li a:hover {
+  color: #007BFF;
+  border-bottom: 2px solid black; 
+}
+
+
+.logout button {
+  background-color: #444;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.logout button:hover {
+  background-color: #333;
+}
+
+.image-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/* .image-section {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+} */
+main {
+  padding: 50px;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.content p strong {
+  font-weight: bold;
+}
+
+.maqruee{
+  background-color: crimson;
+  font-size: 16px;
+  color: #f0f0f0;
+  font-family: inherit;
+  font-weight: bold;
+  font-style: oblique;
+}
+footer h3 {
+  font-size: 18px;
+  color: #fff;
+}
+
+footer p, footer ul li a {
+  font-size: 14px;
+  color: #f0f0f0;
+}
+
+footer ul {
+  padding: 0;
+  margin: 0;
+}
+
+footer ul li {
+  margin-bottom: 10px;
+}
+
+footer ul li a:hover {
+  color: #FFD700;
+}
+a{
+  text-decoration: none;
+}
+/* Main section with background image and parallax scroll */
+/* Main section with background image and parallax scroll */
+.secondimg {
+  position: relative;
+  padding: 100px 20px;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #999;
+  overflow: hidden;
+}
+
+.secondimg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./Images/pvkkfullview.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Parallax effect */
+  filter: blur(8px); /* Blur only on the background */
+  z-index: -1; /* Puts the background behind the content */
+  opacity: 0.8; /* Optional: Adds slight transparency to the background */
+}
+
+/* Content inside the main section */
+.secondimg .content {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.6); /* Dark background to ensure text readability */
+  padding: 20px;
+  border-radius: 10px;
+  z-index: 1; /* Ensures the content is above the background */
+}
+
+.secondimg h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.secondimg p {
+  font-size: 18px;
+  line-height: 1.6;
+}
